@@ -30,6 +30,14 @@ public class Dispositivo {
         this.tipo = tipo;
     }
 
+    public int getPuntaje() {
+        return puntaje;
+    }
+
+    public String getIp() {
+        return ip;
+    }
+
     public void setCalificacion(int puntaje, char nota){
         this.puntaje = puntaje;
         this.nota = nota;
